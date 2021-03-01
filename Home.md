@@ -1,1 +1,16 @@
-Welcome to the robotyosu-go wiki!
+## 導入
+
+1. 以下のリンクより自分のDiscordサーバーにロボちょすを招待します。  
+https://discord.com/api/oauth2/authorize?client_id=815139175837335582&permissions=8&scope=bot
+
+1. 募集機能を使いたいチャンネルで以下のコマンドを入力します。  
+```
+.rt enable
+```
+
+
+## 募集機能
+
+### 募集
+
+`募集内容@募集人数` で募集を開始できます。

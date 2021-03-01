@@ -44,3 +44,29 @@ https://discord.com/api/oauth2/authorize?client_id=815139175837335582&permission
 手動で募集を終了するときは、募集の左側に表示されている番号に続けて「しめ」と書いて下さい。
 
 ![](https://raw.githubusercontent.com/wiki/utyosu/robotyosu-go/images/close.png)
+
+### 募集の再開
+
+間違えて終了してしまった募集を再開するときは「復活」と書いて下さい。
+
+![](https://raw.githubusercontent.com/wiki/utyosu/robotyosu-go/images/resume.png)
+
+募集期限が過ぎてない最後の募集が再開されます。
+
+任意の募集を再開することはできません。
+
+## Q&A
+
+### 不具合もしくは要望があります。
+
+ロボちょすサポート用Discordサーバーでご報告お願いします。
+
+https://discord.gg/G86a3WkrVn
+
+### Twitter連携機能はありますか？
+
+ありますが、負荷が高いのと設定が大変なので一般開放していません。
+
+### ロボちょすBOTを自分で実行したい！(セルフホスト)
+
+[プログラムは公開しています](https://github.com/utyosu/robotyosu-go)のでご自由にどうぞ！

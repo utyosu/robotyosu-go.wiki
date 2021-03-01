@@ -3,12 +3,19 @@
 1. 以下のリンクより自分のDiscordサーバーにロボちょすを招待します。  
 https://discord.com/api/oauth2/authorize?client_id=815139175837335582&permissions=8&scope=bot
 
-1. 募集機能を使いたいチャンネルで以下のコマンドを入力します。  
+1. 募集機能を使いたいチャンネルで以下のコマンドを入力して下さい。  
 ```
 .rt enable
 ```
 
 ![](https://raw.githubusercontent.com/wiki/utyosu/robotyosu-go/images/rt_enable.png)
+
+募集機能を無効化する場合は以下のコマンドを入力して下さい。  
+```
+.rt disable
+```
+
+![](https://raw.githubusercontent.com/wiki/utyosu/robotyosu-go/images/rt_disable.png)
 
 # 募集機能
 

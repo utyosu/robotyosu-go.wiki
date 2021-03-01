@@ -8,6 +8,8 @@ https://discord.com/api/oauth2/authorize?client_id=815139175837335582&permission
 .rt enable
 ```
 
+![有効化](https://raw.githubusercontent.com/wiki/utyosu/robotyosu-go/images/rt_enable.png)
+
 ## 募集機能
 
 ### 募集

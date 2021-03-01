@@ -14,7 +14,7 @@ https://discord.com/api/oauth2/authorize?client_id=815139175837335582&permission
 
 ### 募集
 
-募集を開始するときは `募集内容@募集人数` と書いて下さい。
+募集を開始するときは「募集内容@募集人数」と書いて下さい。
 
 ![](https://raw.githubusercontent.com/wiki/utyosu/robotyosu-go/images/open.png)
 

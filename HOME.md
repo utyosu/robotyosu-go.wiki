@@ -51,7 +51,7 @@ https://discord.com/api/oauth2/authorize?client_id=815139175837335582&permission
 
 - `2022年1月2日 12:00`
 
-- `2022-01-02 12:00`
+- `2022/01/02 12:00`
 
 ## 参加
 
